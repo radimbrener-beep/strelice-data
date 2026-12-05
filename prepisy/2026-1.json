@@ -1,0 +1,138 @@
+{
+  "cislo_zasedani": 1,
+  "vid": "TG8KKVx_APM",
+  "body": [
+    {
+      "index": 0,
+      "start": 222,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Přítomno je všech 15 členů nově zvoleného zastupitelstva a všichni obdrželi osvědčení o svém zvolení. Oznamuji, že pan Radovan Smištík se po komunálních volbách rozhodl vystoupit z volebního uskupení Střeličník a nezávislí kandidáti a bude vykonávat mandát jako nezávislý zastupitel. Přistoupíme ke složení zákonem stanoveného slibu, který přednese paní Lucie Svobodová."},
+        {"who": "Starosta", "role": "s", "text": "Všichni nově zvolení zastupitelé — Eva Bartoňová, Roman Daněk, Jan Dlapka, Lucie Drábková, Alois Liška, Vojtěch Liška, David Marek, Petr Rozsíval, Miroslav Sládek, Radovan Smištík, Robert Ströbinger, Josef Tichý, Petr Valouch, Jakub Vašulín a Jiří Vašulín — složili zákonný slib. Nyní navrhuji schválit program jednání s tím, že bod 17 vypustíme, protože o jednotlivých bodech hlasujeme samostatně. Program byl schválen jednomyslně (15:0)."}
+      ]
+    },
+    {
+      "index": 2,
+      "start": 786,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Navrhuji schválit jako stálé zapisovatelky na volební období 2026–2030 paní Ing. Magdalénu Bartlovou a paní Lucii Svobodovou. Bez dalších návrhů byly obě schváleny jednomyslně (15:0)."},
+        {"who": "Starosta", "role": "s", "text": "Za ověřovatele zápisu z dnešního jednání navrhuji pana Petra Rozsívala a pana Mgr. Roberta Ströbingera a do návrhové komise pana Jana Dlapku a paní Mgr. Evu Bartoňovou. Ověřovatelé byli zvoleni poměrem 14:0:1 (každý se zdržel u své volby), návrhová komise jednomyslně (15:0)."}
+      ]
+    },
+    {
+      "index": 5,
+      "start": 936,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Volební subjekty navrhly do mandátové a volební komise Martina Kavalce (KDU-ČSL), Davida Otoupalíka (Sdružení Střeličník), Jaroslava Štveráčka (nezávislí kandidáti) a Mgr. Ing. Davida Dvořáka (STAN). Prosím návrhovou komisi o přečtení usnesení."},
+        {"who": "Návrhová komise", "role": "k", "text": "Zastupitelstvo obce Střelice schvaluje mandátovou a volební komisi ve složení Martin Kavalec, Mgr. Ing. David Dvořák, David Otoupalík a Jaroslav Štveráček."},
+        {"who": "Starosta", "role": "s", "text": "Mandátová a volební komise byla schválena jednomyslně (15:0). Žádám členy komise, aby si mezi sebou zvolili předsedu."},
+        {"who": "Návrhová komise", "role": "k", "text": "Komise se shodla, že jejím předsedou bude Mgr. Ing. David Dvořák."},
+        {"who": "Starosta", "role": "s", "text": "Děkuji. Přistupujeme ke schválení volebního řádu ustavujícího zasedání: zastupitelstvo volí starostu, místostarostu a tři členy rady obce, ke zvolení je potřeba nadpoloviční většina všech členů (minimálně 8 hlasů). Volby řídí volební komise a hlasuje se pouze pro předem navržené kandidáty, kteří s kandidaturou souhlasili."}
+      ]
+    },
+    {
+      "index": 6,
+      "start": 1243,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Volební řád rovněž upravuje postup při případných dalších kolech volby. Má někdo dotaz? Pokud ne, prosím návrhovou komisi o přečtení usnesení."},
+        {"who": "Návrhová komise", "role": "k", "text": "Zastupitelstvo obce Střelice schvaluje volební řád ustavujícího zasedání zastupitelstva obce."},
+        {"who": "Starosta", "role": "s", "text": "Volební řád byl schválen jednomyslně (15:0). Navrhuji, aby volba starosty, místostarosty a tří členů rady obce proběhla tajně."},
+        {"who": "Návrhová komise", "role": "k", "text": "Zastupitelstvo obce Střelice schvaluje tajnou volbu starosty, místostarosty a tří členů rady obce."}
+      ]
+    },
+    {
+      "index": 7,
+      "start": 1346,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Děkuji. Zastupitelstvo schválilo tajnou volbu starosty, místostarosty a tří členů rady obce jednomyslně (15:0)."}
+      ]
+    },
+    {
+      "index": 8,
+      "start": 1369,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Přistupujeme k volbě starosty, který bude vykonávat funkci jako uvolněný člen zastupitelstva. Vyzývám volební subjekty k podání návrhů."},
+        {"who": "Alois Liška", "role": "z", "text": "KDU-ČSL a Nestraníci navrhují na pozici starosty Jiřího Vašulína."},
+        {"who": "Starosta", "role": "s", "text": "Děkuji, kandidaturu přijímám. Pokud není jiný návrh, předávám slovo volební komisi k provedení tajné volby."},
+        {"who": "Návrhová komise", "role": "k", "text": "V hlasování č. 1 na post starosty bylo vydáno 15 hlasovacích lístků, odevzdáno 15 lístků, z toho 14 platných a 1 neplatný. Počtem 14 hlasů byl starostou obce Střelice zvolen Jiří Vašulín."},
+        {"who": "Starosta", "role": "s", "text": "Děkuji všem zastupitelům za důvěru. Přistupujeme k volbě místostarosty, který bude rovněž uvolněným členem zastupitelstva. Prosím o návrhy."},
+        {"who": "Petr Rozsíval", "role": "z", "text": "Sdružení nezávislých kandidátů Střelice navrhuje na funkci místostarosty pana Josefa Tichého."},
+        {"who": "Místostarosta", "role": "s", "text": "Kandidaturu přijímám."},
+        {"who": "Starosta", "role": "s", "text": "Pokud není jiný návrh, předávám slovo volební komisi."},
+        {"who": "Návrhová komise", "role": "k", "text": "V hlasování č. 2 na pozici místostarosty bylo vydáno 15 hlasovacích lístků, odevzdáno 15, z toho 14 platných a 1 neplatný. Místostarostou obce Střelice byl zvolen pan Josef Tichý."},
+        {"who": "Starosta", "role": "s", "text": "Blahopřeji panu Josefu Tichému ke zvolení."}
+      ]
+    },
+    {
+      "index": 9,
+      "start": 2121,
+      "turns": [
+        {"who": "Návrhová komise", "role": "k", "text": "Zastupitelstvo obce Střelice zvolilo tajnou volbou místostarostou obce Josefa Tichého. Místostarosta obce bude pracovat jako uvolněný člen zastupitelstva."},
+        {"who": "Starosta", "role": "s", "text": "Děkuji. Nyní přistoupíme k volbě tří neuvolněných členů rady obce."}
+      ]
+    },
+    {
+      "index": 10,
+      "start": 2143,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Prosím volební subjekty o návrhy na tři členy rady obce."},
+        {"who": "Alois Liška", "role": "z", "text": "KDU-ČSL a Nestraníci navrhují do rady obce Roberta Ströbingera, Aloise Lišku a Davida Marka."},
+        {"who": "Starosta", "role": "s", "text": "Pokud nejsou jiné návrhy, prosím kandidáty o vyjádření souhlasu. Všichni tři navržení souhlasili s kandidaturou, předávám slovo volební komisi k tajné volbě."},
+        {"who": "Návrhová komise", "role": "k", "text": "V hlasování č. 3 o zbývajících členech rady obce byli všichni tři navržení kandidáti — Mgr. Robert Ströbinger, Ing. Alois Liška a David Marek — zvoleni počtem 15 hlasů."},
+        {"who": "Starosta", "role": "s", "text": "Blahopřeji všem třem zvoleným radním."}
+      ]
+    },
+    {
+      "index": 11,
+      "start": 2449,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Přistupujeme k volbě finančního výboru. Volební subjekty navrhly jako předsedu Vojtěcha Lišku a jako členy Ing. Pavla Stehna (KDU-ČSL a Nestraníci), Ing. Radima Brenera a Martina Záboje (Sdružení Střeličník), Jiřího Mazala (STAN) a Petra Rozsívala s Bc. Kateřinou Humlíčkovou (nezávislí kandidáti). Všichni s kandidaturou souhlasí. Prosím návrhovou komisi o přečtení usnesení."},
+        {"who": "Návrhová komise", "role": "k", "text": "Zastupitelstvo obce Střelice schvaluje obsazení finančního výboru: předseda Vojtěch Liška, členové Ing. Pavel Stehno, Petr Rozsíval, Bc. Kateřina Humlíčková, Ing. Radim Brener, Martin Záboj a Jiří Mazal."},
+        {"who": "Starosta", "role": "s", "text": "Finanční výbor v navrženém složení byl schválen poměrem 14:0:1 (zdržel se Vojtěch Liška)."}
+      ]
+    },
+    {
+      "index": 12,
+      "start": 2569,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Dalším bodem je volba kontrolního výboru. Poprosím pana místostarostu."},
+        {"who": "Místostarosta", "role": "s", "text": "Do kontrolního výboru byli navrženi Mgr. Roman Daněk jako předseda a Mgr. Eva Bartoňová (oba Sdružení Střeličník), Mgr. Ing. David Dvořák (STAN), Jan Dlapka (KDU-ČSL) a Petra Vidláková (Sdružení nezávislých kandidátů). Všichni s navržením souhlasí."},
+        {"who": "Návrhová komise", "role": "k", "text": "Zastupitelstvo obce Střelice schvaluje obsazení kontrolního výboru: předseda Mgr. Roman Daněk, členové Mgr. Eva Bartoňová, Mgr. Ing. David Dvořák, Petra Vidláková a Jan Dlapka."},
+        {"who": "Starosta", "role": "s", "text": "Kontrolní výbor byl schválen jednomyslně (15:0)."}
+      ]
+    },
+    {
+      "index": 13,
+      "start": 2653,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Nyní schválíme měsíční odměny neuvolněným zastupitelům. Poprosím pana místostarostu."},
+        {"who": "Místostarosta", "role": "s", "text": "Podle zákona č. 128/2000 Sb., o obcích, navrhujeme stanovit měsíční odměny neuvolněným členům zastupitelstva takto: člen rady obce 10 785 Kč, předseda výboru nebo komise 5 393 Kč, člen výboru nebo komise 4 478 Kč a člen zastupitelstva obce 2 697 Kč."},
+        {"who": "Návrhová komise", "role": "k", "text": "Zastupitelstvo obce Střelice schvaluje výši měsíčních odměn neuvolněným členům zastupitelstva v uvedených zákonných částkách, vyplácených od 5. 11. 2026."},
+        {"who": "Starosta", "role": "s", "text": "Odměny byly schváleny jednomyslně (15:0)."}
+      ]
+    },
+    {
+      "index": 14,
+      "start": 2793,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Dne 26. listopadu 2026 se koná řádná valná hromada Svazku vodovodů a kanalizací Ivančice, proto je nutné stanovit zástupce obce pro nové volební období. Navrhuji starostu Jiřího Vašulína a jako zástupce místostarostu Josefa Tichého. Má k tomu někdo dotaz? Pokud ne, prosím návrhovou komisi."},
+        {"who": "Návrhová komise", "role": "k", "text": "Zastupitelstvo obce Střelice schvaluje zástupcem ve Svazku vodovodů a kanalizací Ivančice starostu obce Jiřího Vašulína; jeho zástupcem bude místostarosta obce Josef Tichý."},
+        {"who": "Starosta", "role": "s", "text": "Návrh byl schválen jednomyslně (15:0)."}
+      ]
+    },
+    {
+      "index": 15,
+      "start": 2929,
+      "turns": [
+        {"who": "Starosta", "role": "s", "text": "Podobně je třeba potvrdit zastoupení obce v MAS Bobrava, jejíž valná hromada se koná koncem listopadu. Navrhuji starostu Jiřího Vašulína a jako zástupce místostarostu Josefa Tichého. Schváleno jednomyslně (15:0)."},
+        {"who": "Starosta", "role": "s", "text": "Dostáváme se k rozpravě. Chtěl bych poděkovat voličům za podporu pro KDU-ČSL a Nestraníky. Po jednáních se všemi subjekty jsme uzavřeli koaliční dohodu mezi KDU-ČSL a Nestraníky, nezávislými kandidáty a STAN. Děkuji zastupitelům za hlasy při volbě starosty, blahopřeji místostarostovi i radním a těším se na spolupráci se všemi zastupiteli včetně Sdružení Střeličník a nezávislého zastupitele."},
+        {"who": "Starosta", "role": "s", "text": "Představuji dvanáct hlavních bodů koaličního programu: konat zastupitelstvo nejméně pětkrát ročně a pokračovat v pracovních setkáních, věnovat se rekonstrukci základní školy a rozšíření školní jídelny, pokračovat v energetické soběstačnosti obce, zahájit první etapu revitalizace náměstí před úřadem, dokončit rozšíření čistírny odpadních vod, opravovat chodníky, silnice a parkovací místa, s pomocí dotací realizovat cyklostezky na Troubsko, údolím Bobravy a na Ostopovice, vysazovat zeleň, dbát na funkční svoz a třídění odpadů, rozvíjet sociální a rodinnou politiku včetně senior taxi a podporovat kulturní a sportovní spolky."},
+        {"who": "Starosta", "role": "s", "text": "Zvlášť děkuji končícím zastupitelkám Heleně Fialové a Zuzaně Hlouškové, které pracovaly v zastupitelstvu od roku 2002, a také všem ostatním odcházejícím zastupitelům — Petře Zoubkové, Davidu Dvořákovi, Radimu Brenerovi, Martinu Klímovi a Janu Pernikářovi."},
+        {"who": "Helena Fialová", "role": "z", "text": "Děkuji a přeji všem novým zastupitelům, ať se jim práce pro obec daří."},
+        {"who": "Zuzana Hloušková", "role": "z", "text": "Přeji všem zastupitelům hodně zdraví, energie a radosti z práce pro obec, jakou jsem za ty roky měla já."},
+        {"who": "Místostarosta", "role": "s", "text": "Děkuji občanům za důvěru sdružení nezávislých kandidátů i panu starostovi za to, že mě uplynulé čtyři roky provázel vedením obce. Práce pro obec je především o komunikaci s lidmi a hledání efektivních řešení pro většinu obyvatel. Děkuji i konkurenčním zastupitelům za podnětné myšlenky a věřím v dobrou spolupráci v příštích čtyřech letech."},
+        {"who": "Eva Bartoňová", "role": "z", "text": "Jménem Sdružení Střeličník a nezávislých kandidátů blahopřeji ke zvolení a vítám nové tváře v zastupitelstvu. Mrzí nás, že složení rady obce neodpovídá výsledkům voleb, kdy jsme získali druhý nejsilnější mandát, ale dnešní volbou jsme podpořili vzniklou koalici a přijímáme opoziční roli. Zůstáváme věrni našemu programu a podpoříme projekty posouvající obec dobrým směrem. Děkuji voličům a zvu všechny na sobotní výsadbu stromků, dobročinný blešák i večerní ochutnávku vín."},
+        {"who": "Starosta", "role": "s", "text": "Děkuji Evě Bartoňové. Radním připomínám, že první jednání rady obce se uskuteční ve středu 11. listopadu v 15 hodin. Pokud nemá nikdo z občanů ani zastupitelů další dotaz, ustavující zasedání zastupitelstva ukončuji."}
+      ]
+    }
+  ]
+}
