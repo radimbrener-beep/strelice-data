@@ -336,15 +336,15 @@
      "vyloucen": false
     }
    ],
-   "dodavatel": "",
-   "dodavatel_ico": "",
-   "cena": null,
+   "dodavatel": "ENPRAG, s.r.o.",
+   "dodavatel_ico": "62743741",
+   "cena": 314396,
    "zruseno": false,
    "smlouva": true,
    "posledni_dokument": "2026-04-30",
    "predpokladana_hodnota": 560000,
    "lhuta": "2026-04-08T10:00",
-   "stav": "bez výsledku"
+   "stav": "zadáno"
   },
   {
    "id": "P26V00000001",
